@@ -1,6 +1,6 @@
 set(TARGET_SDL3 sdl3)
-set(URL_SDL3 https://github.com/libsdl-org/SDL/archive/refs/tags/release-3.4.18.tar.gz)
-set(URL_MD5_SDL3 a46cf53e1ab54961b306bdb912bc8fca)
+set(URL_SDL3 https://github.com/libsdl-org/SDL/archive/refs/tags/release-3.4.22.tar.gz)
+set(URL_MD5_SDL3 5462a5f97f1976517148d45a1efd2397)
 set(LIBNAME_SDL3 SDL3)
 set(COMMON_CMAKE_ARGS_SDL3 -DSDL_AUDIO=OFF -DSDL_CAMERA=OFF -DSDL_DUMMYVIDEO=OFF -DSDL_EXAMPLES=OFF -DSDL_OFFSCREEN=OFF -DSDL_POWER=OFF -DSDL_RENDER=OFF -DSDL_SENSOR=OFF -DSDL_TESTS=OFF)
 
